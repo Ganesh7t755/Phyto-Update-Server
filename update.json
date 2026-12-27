@@ -3,25 +3,20 @@
   "packageName": "com.ganesh.phytointelligence",
   "versionName": "6.0",
   "versionCode": 71,
-
   "latestVersion": "6.0",
   "latestVersionCode": 71,
-
   "minimumRequiredVersion": "3.0",
-
   "updateRequired": true,
   "forceUpdate": false,
-
+  "gracePeriodEndUtc": "2027-01-16T00:00:00Z",
   "updateUrl": "https://github.com/Ganesh7t755/Phyto-Update-Server/releases/download/v6.0/phyto-intelligence.apk",
-
-"changelog": [
-  "A New Era of Phyto Intelligence — Experience a more refined, organized, and powerful way to explore plant intelligence.",
+  "changelog": [
+   "A New Era of Phyto Intelligence — Experience a more refined, organized, and powerful way to explore plant intelligence.",
   "A redesigned Settings experience with easier access to app preferences.",
   "Discover, select, load, and manage on-device AI models from one dedicated place.",
   "A more organized Botanical Hub for a cleaner app experience.",
   "Refinements throughout the app for a more polished and intuitive experience."
-],
-
+  ],
+  
   "lastUpdated": "2026-11-23"
-    
 }
