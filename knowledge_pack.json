@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "app_overview",
+      "keywords": ["phyto", "intelligence", "overview", "hybrid", "features", "what does"],
+      "content": "Phyto Intelligence is an Android botanical assistant that combines cloud plant vision analysis with 100% offline on-device AI chat. You can identify plants and diagnose leaf diseases from photos or text descriptions, save specimens to My Garden, explore botany guides, and chat privately offline using downloaded GGUF language models."
+    },
+    {
+      "id": "supported_models",
+      "keywords": ["models", "supported", "gguf", "llama", "qwen", "deepseek", "smolvlm", "smollm", "phi", "gemma", "vision", "mmproj", "model library"],
+      "content": "Phyto Intelligence runs standard GGUF models locally via llama.cpp, including Llama, Qwen, DeepSeek-R1, SmolLM, Phi-3.5-mini-instruct, and Gemma text models. For offline photo analysis, vision-language models such as SmolVLM and Qwen2.5-VL are supported when paired with their matching mmproj GGUF projector file."
+    },
+    {
+      "id": "ram_and_model_sizing",
+      "keywords": ["ram", "memory", "sizing", "heating", "thermal", "crash", "requirements", "quantization", "q4", "q8"],
+      "content": "Choose a GGUF model that fits comfortably inside your device's free RAM, including KV cache overhead and any companion mmproj file for vision models. Phones with 4 to 6 GB RAM run 256M to 1.5B models smoothly; 8 GB or more supports 3B to 4B quantized models. Pre-load thermal and RAM checks help prevent overheating."
+    },
+    {
+      "id": "contextual_vs_normal_chat",
+      "keywords": ["contextual", "normal chat", "ask offline ai", "linked session", "specimen chat"],
+      "content": "Normal Offline Chat is a general-purpose botanical conversation powered by your loaded GGUF model. Contextual Plant Chat opens when you tap Ask Offline AI on a scanned plant result: it temporarily attaches that plant's verified name, care data, and diagnosis so you can ask follow-up questions without repeating the plant name."
+    },
+    {
+      "id": "voice_and_languages",
+      "keywords": ["voice", "speech", "tts", "stt", "microphone", "mic", "kannada", "flora", "rowan", "read aloud"],
+      "content": "Phyto Intelligence supports English and Kannada for plant results and voice playback. In Settings, you can pick between Flora and Rowan offline neural voice profiles with live preview. Voice input on the Identify screen uses inline English speech recognition with automatic online and offline fallback so you can describe symptoms hands-free."
+    },
+    {
+      "id": "lux_light_meter",
+      "keywords": ["lux", "light meter", "lux meter", "light sensor", "ambient light"],
+      "content": "The built-in Lux Light Meter uses your phone's ambient light sensor to measure real-time illumination for your plants. Low readings indicate deep shade, moderate readings suit indirect-light foliage plants, and high readings reflect bright sun or direct outdoor light. Measure right next to your plant's leaves for accurate placement."
+    },
+    {
+      "id": "privacy_and_offline",
+      "keywords": ["privacy", "offline", "private", "internet", "on-device", "cloud", "my garden"],
+      "content": "Offline AI chat runs 100% locally on your device through llama.cpp, so prompts and chat history never leave your phone. Saved specimens in My Garden are stored locally in an on-device Room database. Internet is only used for cloud plant identification, checking app updates, or downloading optional GGUF model files."
+    },
+    {
+      "id": "botany_hub",
+      "keywords": ["botany", "hub", "guides", "education", "physiology", "encyclopedia", "articles"],
+      "content": "The Botany Hub tab provides curated, offline-ready reference guides covering plant care fundamentals, watering habits, soil drainage, sunlight planning, and plant physiology. It works anytime without an internet connection, helping you build stronger gardening skills alongside your saved specimen records in My Garden."
+    },
+    {
+      "id": "aloe_vera_care",
+      "keywords": ["aloe", "aloe vera", "lolesara", "ghritkumari", "aloe barbadensis"],
+      "content": "Aloe Vera thrives in bright, indirect to gentle direct sunlight and gritty, fast-draining soil mixed with sand or perlite. Water deeply only after the soil dries completely, usually every 10 to 14 days. During humid Indian monsoons, shelter pots from constant rain and ensure drainage holes stay clear to prevent root rot."
+    },
+    {
+      "id": "tulsi_care",
+      "keywords": ["tulsi", "tulasi", "holy basil", "sacred basil", "ocimum tenuiflorum"],
+      "content": "Tulsi (Holy Basil, Ocimum tenuiflorum) grows best in 4 to 6 hours of direct morning sunlight and fertile, well-draining loamy soil. Water when the top inch feels dry, keeping roots moist but never soggy. Pinch off emerging flower spikes to encourage lush leaves and shield pots from cold winter drafts or heavy monsoon waterlogging."
+    },
+    {
+      "id": "lantana_care",
+      "keywords": ["lantana", "lantana camara", "hesaru gida"],
+      "content": "Lantana loves full direct sunlight for 6 or more hours daily and adapts easily to average, well-draining garden soil. Water regularly while young, then sparingly once established because mature plants tolerate heat and drought well. Lightly trim leggy stems after heavy blooming to keep compact growth. Caution: berries and leaves are toxic to pets and children if ingested."
+    },
+    {
+      "id": "money_plant_care",
+      "keywords": ["money plant", "pothos", "devils ivy", "epipremnum aureum"],
+      "content": "Money Plant (Pothos, Epipremnum aureum) prefers bright indirect light and tolerates shaded indoor corners in Indian apartments. Use loose, well-draining potting mix with cocopeat and water when the top two inches feel dry. Wipe dusty leaves monthly and trim long vines to promote fuller branching. Caution: leaves and sap are toxic to pets and children if chewed."
+    },
+    {
+      "id": "white_pitcher_plant_care",
+      "keywords": ["white pitcher plant", "pitcher plant", "sarracenia leucophylla"],
+      "content": "White Pitcher Plant (Sarracenia leucophylla) needs 5 to 6 hours of bright sun and nutrient-free acidic peat and sand mix. Keep the pot standing in a shallow tray of rainwater or distilled water because tap water minerals damage roots. Avoid regular fertilizer and protect from dry hot summer winds in Indian plains."
+    },
+    {
+      "id": "coatbuttons_care",
+      "keywords": ["coatbuttons", "tridax procumbens", "gaddi chamanthi"],
+      "content": "Coatbuttons (Tridax procumbens) thrives in full sun and dry, sandy or gravelly soil with minimal care. It survives Indian summers effortlessly and needs watering only during prolonged dry spells if grown intentionally. Allow excess monsoon rain to drain freely, as waterlogged clay quickly weakens its shallow creeping stems."
+    },
+    {
+      "id": "morinda_coreia_care",
+      "keywords": ["morinda coreia", "aal", "noni", "maddi"],
+      "content": "Morinda coreia grows well in full sun to light shade and tolerates poor, rocky, or red loamy soils across India. Water young saplings weekly until roots establish, then reduce watering once mature. Apply light organic compost before the monsoon to support steady leaf growth and sturdy branching."
+    },
+    {
+      "id": "monstera_deliciosa_care",
+      "keywords": ["monstera", "monstera deliciosa", "swiss cheese plant"],
+      "content": "Monstera Deliciosa thrives in bright, filtered indirect light away from harsh afternoon Indian sun that scorches leaves. Plant in airy, chunky mix with bark, cocopeat, and perlite, and water when the top two inches dry out. Provide a moss pole for climbing support. Caution: leaves and stems are toxic to pets and children if ingested."
+    },
+    {
+      "id": "rose_care",
+      "keywords": ["rose", "roses", "rosa rubiginosa", "gulabi"],
+      "content": "Roses need 6 or more hours of direct morning sunlight, good airflow, and rich, well-draining loamy soil. Water deeply at the base instead of wetting foliage to discourage fungal spots in humid weather. Feed monthly with compost during the cooler growing season and deadhead spent blooms to encourage fresh flushes."
+    },
+    {
+      "id": "hibiscus_care",
+      "keywords": ["hibiscus", "china rose", "gudhal", "dasavala", "sembaruthi", "hibiscus rosa sinensis"],
+      "content": "Hibiscus (Gudhal, Dasavala) flowers abundantly with 5 to 6 hours of bright morning sunlight and fertile, slightly acidic, well-draining soil. Keep soil evenly moist in hot Indian summers without letting pots sit in water. Feed with potassium-rich organic manure every few weeks and watch leaf undersides for mealybugs during humid months."
+    },
+    {
+      "id": "neem_care",
+      "keywords": ["neem", "azadirachta indica", "bevu", "nimba", "indian lilac", "margosa", "neem oil"],
+      "content": "Neem (Azadirachta indica) is a hardy, drought-tolerant tree that thrives in full sun and deep, well-draining sandy or loamy soil. Water young saplings regularly until established, then water sparingly during dry seasons. Avoid heavy clay with standing water, which stresses roots, and shape lower branches only during cool dry months."
+    },
+    {
+      "id": "jasmine_care",
+      "keywords": ["jasmine", "jasminum officinale", "chameli", "jaji"],
+      "content": "Common Jasmine (Chameli, Jasminum officinale) blooms best in 4 to 6 hours of bright sunlight and well-draining, humus-rich soil. Water deeply when the top inch dries out, easing off slightly during cool winter rest. Give vines a trellis to climb and prune lightly after each major flowering flush to spur fresh buds."
+    },
+    {
+      "id": "curry_leaf_care",
+      "keywords": ["curry leaf", "kadi patta", "karibevu", "karuveppilai", "murraya koenigii"],
+      "content": "Curry Leaf (Kadi Patta, Murraya koenigii) needs 5 to 6 hours of direct sunlight and loose, well-draining soil enriched with compost. Water thoroughly when the top two inches dry out, cutting back during cool winter dormancy. Harvest sprigs from the tips to keep the plant bushy and feed occasionally with diluted sour buttermilk."
+    },
+    {
+      "id": "sunflower_care",
+      "keywords": ["sunflower", "surajmukhi", "suryakanti", "helianthus annuus"],
+      "content": "Sunflower (Surajmukhi, Helianthus annuus) requires 6 to 8 hours of full direct sunlight and deep, fertile, well-draining soil. Water deeply at the root zone whenever the topsoil dries, especially while buds develop. In windy Indian terraces or balconies, stake tall stems early so heavy flower heads stay upright."
+    },
+    {
+      "id": "marigold_care",
+      "keywords": ["marigold", "genda", "chendu hoovu", "tagetes erecta"],
+      "content": "Marigold (Genda, Tagetes erecta) performs best in full direct sunlight and average, well-draining potting mix or garden beds. Water at the base when the top inch dries out, avoiding damp foliage to prevent mildew. Deadhead faded blooms regularly to extend flowering through cooler Indian autumn, winter, and spring months."
+    },
+    {
+      "id": "periwinkle_care",
+      "keywords": ["periwinkle", "vinca", "sadabahar", "nithya pushpa", "catharanthus roseus"],
+      "content": "Periwinkle (Sadabahar, Catharanthus roseus) loves hot, sunny balconies and well-draining sandy loam soil. Water moderately only when topsoil dries because over-wet soil causes stem rot, especially in monsoon rains. Pinch young tips for bushy growth. Caution: all parts are toxic to pets and children if swallowed in quantity."
+    },
+    {
+      "id": "bougainvillea_care",
+      "keywords": ["bougainvillea", "paperflower", "kagada hoovu", "bougainvillea spectabilis"],
+      "content": "Bougainvillea demands 6 or more hours of harsh direct sunlight and lean, fast-draining soil. Water sparingly once established; mild dryness actually triggers heavier blooming, while constant wet soil produces leaves instead of bracts. In Indian balconies, trim back unruly shoots after a flowering wave and avoid high-nitrogen fertilizers."
+    },
+    {
+      "id": "orchid_care",
+      "keywords": ["orchid", "orchidaceae", "epiphyte orchid"],
+      "content": "Orchids prefer bright, filtered indirect light like an east-facing window and an airy medium of pine bark, charcoal, and coconut husk chips instead of soil. Water thoroughly once roots turn silvery, letting excess drain completely. Provide gentle air movement during humid Indian monsoons to keep crowns dry and healthy."
+    },
+    {
+      "id": "snake_plant_care",
+      "keywords": ["snake plant", "sansevieria", "dracaena trifasciata", "haavu gida", "nagphani"],
+      "content": "Snake Plant adapts from low indoor corners to bright indirect light and needs gritty, fast-draining cactus mix. Water very sparingly, waiting until the soil is bone dry every 2 to 3 weeks, and even less in winter or monsoon. Caution: leaves contain saponins that are mildly toxic to cats and dogs if chewed."
+    },
+    {
+      "id": "desert_cactus_care",
+      "keywords": ["desert cactus", "cactus", "cactaceae"],
+      "content": "Desert Cactus needs 4 to 6 hours of bright direct light and porous soil with coarse sand or gravel for instant drainage. Water deeply only once every 2 to 4 weeks when soil is completely dry, reducing further during monsoon humidity. Always use terracotta pots with drainage holes to protect roots from rot."
+    },
+    {
+      "id": "lily_care",
+      "keywords": ["lily", "lilium", "lilies"],
+      "content": "True Lilies (Lilium) grow best in bright morning sun with shaded, cool roots and rich, fast-draining soil. Keep soil lightly moist during active growth without allowing bulbs to sit in soggy monsoon beds. Stake tall stems gently and cut back faded flower heads. Caution: all parts, including pollen, are severely toxic to cats."
+    },
+    {
+      "id": "peppermint_care",
+      "keywords": ["peppermint", "mint", "pudina", "mentha piperita"],
+      "content": "Peppermint (Pudina, Mentha piperita) grows best in bright morning sun with light afternoon shade in hot Indian summers. Use moist, rich, well-draining potting mix and keep soil consistently damp without standing water. Grow it in its own wide container because spreading roots quickly crowd neighboring herbs; trim stems regularly for fresh growth."
+    },
+    {
+      "id": "fern_care",
+      "keywords": ["fern", "polypodiopsida", "boston fern"],
+      "content": "Ferns thrive in bright shaded corners with indirect light, away from hot dry Indian afternoon winds. Plant in moisture-retentive yet well-draining mix containing cocopeat and leaf mold. Keep soil lightly damp, misting foliage gently on dry summer days, and never let the root ball dry out completely."
+    },
+    {
+      "id": "bamboo_care",
+      "keywords": ["bamboo", "bambusoideae", "baans", "bidiru", "moongil"],
+      "content": "Outdoor Bamboo prefers full sun to partial shade and deep, fertile, well-draining soil. Water regularly during the first year and hot Indian summers while keeping monsoon drainage open. In gardens, choose clumping varieties over running types to avoid invasive spread, and mulch around the base to conserve moisture."
+    },
+    {
+      "id": "lotus_care",
+      "keywords": ["lotus", "kamal", "tavare", "thamarai", "nelumbo nucifera"],
+      "content": "Sacred Lotus (Kamal, Nelumbo nucifera) needs 6 or more hours of full direct sunlight and heavy clay loam at the bottom of a wide, hole-free tub. Keep at least 6 to 10 inches of clean water above the soil line, topping up during hot summer evaporation. Feed gently with slow-release aquatic fertilizer tablets during warm months."
+    },
+    {
+      "id": "chrysanthemum_care",
+      "keywords": ["chrysanthemum", "guldaudi", "sevanthige", "sevanthi", "chrysanthemum morifolium"],
+      "content": "Chrysanthemum (Guldaudi, Sevanthige) thrives in bright sunlight for 5 to 6 hours and rich, loose, well-draining soil. Water at the base when the top inch feels dry and keep leaves dry to discourage fungal leaf spots. Pinch young growing tips early in autumn to produce dense, bushy winter blooms across India."
+    },
+    {
+      "id": "lavender_care",
+      "keywords": ["lavender", "lavandula angustifolia"],
+      "content": "Lavender prefers full direct sun for 6 hours and gritty, alkaline, fast-draining sandy soil. Water sparingly only after the topsoil dries completely because humid Indian monsoons and wet roots quickly cause fungal rot. Use unglazed clay pots, space plants for airflow, and shelter pots from heavy downpours."
+    },
+    {
+      "id": "peace_lily_care",
+      "keywords": ["peace lily", "spathiphyllum"],
+      "content": "Peace Lily prefers soft, indirect indoor light and moist, airy, well-draining potting mix rich in cocopeat. Water thoroughly when leaves begin to droop slightly, never leaving standing water in the saucer. Wipe leaves clean and shield from harsh summer sun. Caution: leaves and sap are toxic to pets and children if chewed."
+    },
+    {
+      "id": "paddy_care",
+      "keywords": ["paddy", "rice", "oryza sativa", "dhaan", "bhatta"],
+      "content": "Paddy (Rice, Oryza sativa) requires full sunlight, warm temperatures, and fertile clay-loam soil capable of holding moisture. Maintain shallow standing water during active tillering and drain gradually before grain maturity. In Indian kharif planting, use balanced organic or recommended nitrogen nutrition and keep bunds clean to reduce weed competition."
+    },
+    {
+      "id": "wheat_care",
+      "keywords": ["wheat", "triticum aestivum", "gehun", "godhi"],
+      "content": "Wheat (Gehun, Triticum aestivum) is a cool-season Indian rabi crop needing full sunlight and fertile, well-draining loamy soil. Irrigate lightly at key stages such as crown root initiation, tillering, flowering, and grain filling, avoiding waterlogging. Sow during cool autumn-winter temperatures for strong stalks and healthy ear development."
+    },
+    {
+      "id": "maize_care",
+      "keywords": ["maize", "corn", "zea mays", "makka", "mekkejola"],
+      "content": "Maize (Corn, Zea mays) needs 6 to 8 hours of direct sunlight and deep, fertile, well-draining loamy soil. Keep moisture steady especially during tasseling and cob formation, while ensuring monsoon rains drain away promptly. Space plants in blocks rather than single rows to support wind pollination and fuller kernels."
+    },
+    {
+      "id": "tomato_care",
+      "keywords": ["tomato", "tamatar", "thakkali", "solanum lycopersicum"],
+      "content": "Tomato (Tamatar, Solanum lycopersicum) needs 6 hours of direct sun and rich, well-draining soil with compost. Water deeply and consistently at the base to prevent blossom end rot and cracked fruits, avoiding wet foliage. Stake stems early in Indian balcony pots and apply balanced feeding once flowering starts."
+    },
+    {
+      "id": "cotton_care",
+      "keywords": ["cotton", "kapas", "hatti", "gossypium"],
+      "content": "Cotton (Kapas, Gossypium) thrives in full sun, warm Indian climates, and deep, well-draining black or loamy soil. Irrigate moderately during vegetative growth and boll development, but avoid heavy waterlogging and stop excess water as bolls open. Monitor new shoots early for sucking pests and keep field rows airy."
+    },
+    {
+      "id": "sugarcane_care",
+      "keywords": ["sugarcane", "ganna", "kabbu", "saccharum officinarum"],
+      "content": "Sugarcane (Ganna, Saccharum officinarum) needs full sun, long warm seasons, and deep, fertile, well-draining loamy soil. Water regularly through hot summer growth months while ensuring monsoon drainage prevents root suffocation. Mulch rows with dry leaves to retain moisture and earth up soil around clumps for strong stalk support."
+    },
+    {
+      "id": "banana_care",
+      "keywords": ["banana", "kela", "balehannu", "vazhai", "musa acuminata"],
+      "content": "Banana (Kela, Balehannu) thrives in full sunlight, warm humidity, and rich, deep, well-draining soil loaded with compost. Water generously during dry summers because large leaves lose moisture quickly, while keeping excess monsoon water moving away. Mulch heavily around the base and protect tall pseudostems from strong coastal or summer winds."
+    },
+    {
+      "id": "mango_care",
+      "keywords": ["mango", "mangoes", "aam", "mavu", "mangifera indica"],
+      "content": "Mango (Mangifera indica) needs full direct sunlight and deep, well-draining loamy or alluvial soil. Water young saplings regularly until established; for mature fruiting trees, reduce irrigation before flowering and water again once pea-sized fruits set. In Indian home gardens, prune crossing inner branches after harvest for better airflow."
+    },
+    {
+      "id": "coconut_care",
+      "keywords": ["coconut", "nariyal", "tengu", "thennai", "cocos nucifera"],
+      "content": "Coconut Palm (Nariyal, Cocos nucifera) flourishes in full sun, warm tropical weather, and deep, well-draining sandy loam soil. Water deeply during dry summer spells to maintain steady frond and nut production, keeping basins free of standing monsoon water. Apply organic manure and potash around the root ring before the rains."
+    },
+    {
+      "id": "areca_nut_care",
+      "keywords": ["areca nut", "supari", "adike", "areca catechu"],
+      "content": "Areca Nut (Supari, Areca catechu) grows best in warm, humid regions with filtered light when young, then full sun, in deep well-draining loam. Irrigate regularly during dry months while providing clean drainage trenches during heavy monsoons. Mulch the basin with fallen fronds to keep soil cool and preserve moisture."
+    },
+    {
+      "id": "chilli_care",
+      "keywords": ["chilli", "chili", "mirch", "menasinakayi", "milagai", "capsicum annuum"],
+      "content": "Chilli (Mirch, Capsicum annuum) needs 5 to 6 hours of direct sunlight and loose, fertile, well-draining potting mix. Water when the top inch dries out, avoiding soggy roots that cause yellowing and flower drop. Pinch early tips for bushier branching and check tender leaves regularly for curled-leaf pests in warm weather."
+    },
+    {
+      "id": "potato_care",
+      "keywords": ["potato", "potatoes", "aloo", "alugadde", "urulaikizhangu", "solanum tuberosum"],
+      "content": "Potato (Aloo, Solanum tuberosum) is a cool-season crop needing full sun and loose, well-draining sandy loam. Keep soil evenly moist while tubers form without letting heavy water sit. Mound soil over emerging shoots so tubers stay covered. Caution: greened potato tubers, sprouts, and leaves contain toxic solanine and must not be eaten."
+    },
+    {
+      "id": "onion_care",
+      "keywords": ["onion", "pyaaz", "eerulli", "vengayam", "allium cepa"],
+      "content": "Onion (Pyaaz, Allium cepa) thrives in full direct sunlight and loose, fertile, well-draining soil. Water lightly and regularly during bulb growth, then stop irrigation once necks soften and tops begin to fall over so bulbs cure properly. Shallow roots dislike weeds, so keep surrounding soil clean and mulched lightly."
+    },
+    {
+      "id": "groundnut_care",
+      "keywords": ["groundnut", "peanut", "moongphali", "kadalekai", "arachis hypogaea"],
+      "content": "Groundnut (Moongphali, Arachis hypogaea) needs full sunlight and friable, well-draining sandy loam soil so developing pegs can enter easily. Water gently during flowering and pod filling while avoiding compacted wet clay. Keep soil loose around the base and withhold heavy irrigation near harvest maturity for clean dry pods."
+    },
+    {
+      "id": "coffee_care",
+      "keywords": ["coffee", "coffea arabica", "kaapi"],
+      "content": "Coffee (Coffea arabica) prefers cool, dappled shade under taller canopy trees and rich, slightly acidic, well-draining loamy soil. Keep soil consistently moist during dry spells without waterlogging roots, and mulch heavily with dry leaf litter. High afternoon Indian plains heat scorches leaves, so shelter potted plants on shaded verandas."
+    },
+    {
+      "id": "tea_care",
+      "keywords": ["tea", "camellia sinensis", "chai"],
+      "content": "Tea (Camellia sinensis) flourishes in bright filtered sunlight, humid air, and deep, acidic, well-draining soil. Water regularly with soft or rainwater so roots stay evenly moist yet never stagnant. It prefers cool misty conditions and benefits from organic leaf mulch around the base to protect shallow feeder roots."
+    },
+    {
+      "id": "cardamom_care",
+      "keywords": ["cardamom", "elaichi", "yelakki", "elakkai", "elettaria cardamomum"],
+      "content": "Cardamom (Elaichi, Elettaria cardamomum) grows best in cool, shaded forest-like spots with rich, humus-filled, well-draining soil. Maintain steady soil moisture year-round and high ambient humidity, avoiding dry harsh Indian summer winds. Mulch generously with decomposing leaves and avoid disturbing its shallow rhizome clumps during weeding."
+    },
+    {
+      "id": "black_pepper_care",
+      "keywords": ["black pepper", "kali mirch", "kalu menasu", "milagu", "piper nigrum"],
+      "content": "Black Pepper (Kali Mirch, Piper nigrum) is a tropical vine preferring dappled shade on a support tree or pole and rich, well-draining soil. Keep roots evenly moist through dry months while ensuring steep drainage during heavy monsoons. Apply well-rotted compost around the base before rains to support vigorous climbing shoots."
+    },
+    {
+      "id": "turmeric_care",
+      "keywords": ["turmeric", "haldi", "arishina", "manjal", "curcuma longa"],
+      "content": "Turmeric (Haldi, Curcuma longa) thrives in partial shade to gentle sun and loose, fertile, well-draining loamy soil. Plant rhizomes before monsoon onset and keep soil lightly moist throughout the warm growing season. Reduce watering once leaves turn yellow and dry out naturally so mature underground rhizomes cure well before harvest."
+    },
+    {
+      "id": "ginger_care",
+      "keywords": ["ginger", "adrak", "shunti", "inji", "zingiber officinale"],
+      "content": "Ginger (Adrak, Zingiber officinale) prefers bright partial shade, warm humidity, and loose, compost-rich, well-draining soil. Keep potting mix steadily moist during active leafy growth without letting water pool around rhizomes. Mulch lightly to preserve moisture in Indian summers and cut back watering as foliage yellows before harvest."
+    },
+    {
+      "id": "papaya_care",
+      "keywords": ["papaya", "papita", "pappayi", "pappali", "carica papaya"],
+      "content": "Papaya (Papita, Carica papaya) needs full direct sunlight and deeply fertile, fast-draining soil. Water regularly during dry heat while strictly avoiding standing monsoon water around the trunk, which rapidly causes collar rot. In Indian gardens, grow in raised mounds if soil holds water and shelter young trunks from strong gusts."
+    },
+    {
+      "id": "guava_care",
+      "keywords": ["guava", "amrood", "seebekayi", "koyya", "psidium guajava"],
+      "content": "Guava (Amrood, Psidium guajava) thrives in full direct sunlight and adapts well to most well-draining Indian soils. Water young plants regularly and mature trees deeply during fruit swelling, easing off slightly in cool winter. Lightly prune overlapping interior branches after fruiting to encourage sunlight penetration and healthier fruit set."
+    },
+    {
+      "id": "pomegranate_care",
+      "keywords": ["pomegranate", "anar", "dalimbe", "mathulai", "punica granatum"],
+      "content": "Pomegranate (Anar, Punica granatum) loves full direct sunlight, hot dry air, and well-draining loamy or slightly sandy soil. Water deeply when topsoil dries, keeping moisture steady during fruit development to prevent cracking. Avoid heavy wet shade; dwarf cultivars perform very well in large sunlit Indian terrace pots with compost."
+    },
+    {
+      "id": "lemon_care",
+      "keywords": ["lemon", "lime", "nimbu", "nimbe", "elumichai", "citrus limon"],
+      "content": "Lemon (Nimbu, Citrus limon) needs 6 or more hours of direct sun and rich, fast-draining slightly acidic soil. Water deeply when the top two inches feel dry, letting excess drain freely during monsoon rains. Feed periodically with compost and micronutrients to prevent yellowing leaves, and remove dead inner twigs cleanly."
+    },
+    {
+      "id": "watermelon_care",
+      "keywords": ["watermelon", "tarbuj", "kallangadi", "citrullus lanatus"],
+      "content": "Watermelon (Tarbuj, Citrullus lanatus) needs full direct sun, warm summer weather, and loose, fertile, sandy loam soil. Water deeply during vine growth and flowering, then ease back slightly as fruits ripen to boost sweetness. Provide wide sprawling space or strong netting if training vertically on sunny Indian terraces."
+    },
+    {
+      "id": "eggplant_care",
+      "keywords": ["eggplant", "brinjal", "baingan", "badanekayi", "kathirikkai", "solanum melongena"],
+      "content": "Brinjal (Eggplant, Solanum melongena) grows best in 6 hours of direct sunlight and fertile, well-draining loamy soil. Water deeply at the base whenever the top inch dries out, keeping moisture even as fruits form. Stake heavy fruiting branches and check tender leaves routinely during warm Indian weather for sap-sucking pests."
+    },
+    {
+      "id": "okra_care",
+      "keywords": ["okra", "ladyfinger", "bhindi", "bendekayi", "vendakkai", "abelmoschus esculentus"],
+      "content": "Okra (Bhindi, Abelmoschus esculentus) thrives in full direct sun, warm weather, and well-draining compost-enriched soil. Water deeply when topsoil dries, avoiding prolonged soggy conditions during monsoons. Harvest tender green pods every two days so plants keep flowering steadily throughout Indian summer and rainy seasons."
+    },
+    {
+      "id": "moringa_care",
+      "keywords": ["moringa", "drumstick", "sahjan", "nuggekayi", "murungai", "moringa oleifera"],
+      "content": "Moringa (Drumstick, Moringa oleifera) thrives in full direct sunlight and fast-draining sandy or loamy soil. It is strongly drought-tolerant once established, so water sparingly during dry spells and never let roots stand in monsoon water. Tip-prune young saplings to keep canopies reachable for easy leaf and pod harvesting."
+    },
+    {
+      "id": "banyan_care",
+      "keywords": ["banyan", "bargad", "aalada mara", "aalamaram", "ficus benghalensis"],
+      "content": "Banyan (Bargad, Ficus benghalensis) prefers full direct sun and deep, well-draining soil with wide room for spreading roots and aerial props. Water young trees regularly until established, after which mature specimens survive Indian droughts easily. Avoid planting close to foundations, pipes, or narrow concrete footpaths."
+    },
+    {
+      "id": "teak_care",
+      "keywords": ["teak", "sagwan", "tegu", "tectona grandis"],
+      "content": "Teak (Sagwan, Tectona grandis) requires full sunlight and deep, well-draining alluvial or loamy soil. It handles seasonal Indian dry spells well and sheds leaves naturally in winter. Ensure young saplings receive steady water in their first dry season and strictly avoid waterlogged clay sites that stunt trunk growth."
+    },
+    {
+      "id": "winged_bean_care",
+      "keywords": ["winged bean", "four angled bean", "psophocarpus tetragonolobus"],
+      "content": "Winged Bean (Psophocarpus tetragonolobus) thrives in full sun to light shade and fertile, well-draining loamy soil. Water regularly to keep roots evenly moist during pod formation, giving excess monsoon rain clear drainage. Provide a sturdy trellis early because vigorous climbing vines quickly cover fences and balcony railings."
+    },
+    {
+      "id": "cissus_care",
+      "keywords": ["cissus", "hadjod", "astisankhala", "pirandai", "cissus quadrangularis"],
+      "content": "Cissus (Hadjod, Cissus quadrangularis) grows best in bright sunlight to light shade and gritty, fast-draining soil. Water lightly only after the soil dries out, cutting back sharply during humid Indian monsoons to prevent stem rot. Provide a light support stake as its segmented green climbing stems lengthen quickly."
+    },
+    {
+      "id": "peepal_care",
+      "keywords": ["peepal", "arali mara", "arasamaram", "bodhi tree", "ficus religiosa"],
+      "content": "Peepal (Sacred Fig, Ficus religiosa) thrives in full direct sunlight and adapts to almost any well-draining Indian soil. Water young saplings through their first two summers; mature trees are remarkably hardy and drought-tolerant. Because roots are vigorous, plant well away from building walls, tanks, and paved drains."
+    },
+    {
+      "id": "amla_care",
+      "keywords": ["amla", "nellikayi", "nellikai", "indian gooseberry", "phyllanthus emblica"],
+      "content": "Amla (Indian Gooseberry, Phyllanthus emblica) prefers full direct sun and deep, well-draining sandy loam soil. Water young saplings steadily during hot summers, while mature trees handle dry Indian climates with ease. Apply organic compost once before monsoon rains and prune crowded inner branches after winter harvest."
+    },
+    {
+      "id": "ashwagandha_care",
+      "keywords": ["ashwagandha", "amukkara", "withania somnifera"],
+      "content": "Ashwagandha (Withania somnifera) thrives in full direct sunlight and dry, light, well-draining sandy or rocky soil. Water very sparingly because excessive moisture and heavy monsoons rapidly trigger root rot. It grows well in warm, semi-arid Indian regions with minimal fertilizer and full airflow around low branching stems."
+    },
+    {
+      "id": "brahmi_care",
+      "keywords": ["brahmi", "ondelaga", "vallarai", "bacopa monnieri"],
+      "content": "Brahmi (Bacopa monnieri) thrives in bright partial shade to morning sun and constantly moist, rich, loamy soil. Unlike most herbs, it loves dampness and grows well in shallow trays or poorly drained tubs during warm Indian weather. Trim creeping stems regularly to keep fresh tender shoots sprouting."
+    },
+    {
+      "id": "touch_me_not_care",
+      "keywords": ["touch me not", "chhui mui", "lachaku", "mimosa pudica"],
+      "content": "Touch-Me-Not (Mimosa pudica) grows best in bright sunlight to light afternoon shade and moist, well-draining loamy soil. Water when the topsoil feels dry without leaving pots waterlogged during heavy rains. Keep away from frequent unnecessary leaf-touching so the sensitive plant preserves energy for steady blooming."
+    },
+    {
+      "id": "henna_care",
+      "keywords": ["henna", "mehndi", "madarangi", "marudhani", "lawsonia inermis"],
+      "content": "Henna (Mehndi, Lawsonia inermis) thrives in full direct sun, intense Indian summer heat, and well-draining sandy or loamy soil. Water young plants regularly until established, then water moderately once mature because it tolerates dry spells well. Trim straggly shoots lightly to maintain a dense, leafy hedge."
+    },
+    {
+      "id": "betel_leaf_care",
+      "keywords": ["betel leaf", "paan", "vilyadele", "vetrilai", "piper betle"],
+      "content": "Betel Leaf (Paan, Piper betle) prefers warm, humid, dappled shade and rich, well-draining soil with plenty of compost. Water frequently enough to keep potting mix lightly damp without soggy roots. Train vines up a moss stick or support pole and shield tender leaves from hot dry summer winds."
+    },
+    {
+      "id": "indian_bay_leaf_care",
+      "keywords": ["indian bay leaf", "tej patta", "dalchini patta", "cinnamomum tamala"],
+      "content": "Indian Bay Leaf (Tej Patta, Cinnamomum tamala) grows best in bright filtered light to gentle sun and deep, moist, well-draining loamy soil. Water regularly in dry Indian summers while avoiding stagnant wet clay around roots. Mulch the basin lightly and harvest only a few mature leaves at a time."
+    },
+    {
+      "id": "tamarind_care",
+      "keywords": ["tamarind", "imli", "hunase", "puli", "tamarindus indica"],
+      "content": "Tamarind (Imli, Tamarindus indica) needs full direct sunlight and deep, well-draining loamy or sandy soil. Water young saplings regularly in hot months; mature trees are extremely drought-tolerant across Indian plains. Avoid swampy soil and give the broad canopy generous open space for long-term root and crown growth."
+    },
+    {
+      "id": "jackfruit_care",
+      "keywords": ["jackfruit", "kathal", "halasu", "artocarpus heterophyllus"],
+      "content": "Jackfruit (Kathal, Artocarpus heterophyllus) thrives in full sun, warm humid climates, and deep, rich, well-draining soil. Water regularly during dry summers when young or carrying heavy fruits, and ensure monsoon runoff drains quickly because roots dislike standing water. Mulch generously and remove weak dead inner limbs after fruiting."
+    },
+    {
+      "id": "bitter_gourd_care",
+      "keywords": ["bitter gourd", "karela", "hagalakayi", "pavakkai", "momordica charantia"],
+      "content": "Bitter Gourd (Karela, Momordica charantia) requires 6 hours of direct sunlight and fertile, well-draining soil rich in compost. Water deeply when topsoil dries, avoiding wet leaves late in the evening to curb mildew. Provide a strong trellis early for climbing vines and harvest young firm fruits regularly to boost yield."
+    },
+    {
+      "id": "bottle_gourd_care",
+      "keywords": ["bottle gourd", "lauki", "sorekayi", "surakkai", "lagenaria siceraria"],
+      "content": "Bottle Gourd (Lauki, Lagenaria siceraria) needs full direct sunlight and deep, fertile, well-draining loamy soil. Water generously during hot Indian summers while keeping drainage clear in monsoon rains. Train vigorous vines onto a sturdy overhead pandal or trellis so long fruits hang straight with good airflow."
+    },
+    {
+      "id": "ridge_gourd_care",
+      "keywords": ["ridge gourd", "turai", "heerekayi", "peerkangai", "luffa acutangula"],
+      "content": "Ridge Gourd (Turai, Luffa acutangula) loves full sunlight and rich, moist, well-draining soil. Water consistently at the root zone during flowering and fruit swelling, easing off if heavy monsoon rains saturate beds. Give vines a strong trellis and pick fruits while young and tender for continuous production."
+    },
+    {
+      "id": "snake_gourd_care",
+      "keywords": ["snake gourd", "chichinda", "padavalakai", "pudalangai", "trichosanthes cucumerina"],
+      "content": "Snake Gourd (Padavalakai, Trichosanthes cucumerina) grows best in full direct sunlight and fertile, well-draining compost-rich soil. Keep soil evenly moist in warm weather while avoiding waterlogged monsoon beds. Train vines onto a high overhead trellis so slender hanging fruits develop cleanly with good air circulation."
+    },
+    {
+      "id": "garlic_care",
+      "keywords": ["garlic", "lahsun", "bellulli", "poondu", "allium sativum"],
+      "content": "Garlic (Lahsun, Allium sativum) prefers full direct sunlight and loose, fertile, well-draining sandy loam soil. Plant individual cloves in cool Indian autumn weather and water moderately during leaf growth. Stop watering once lower leaves begin yellowing and drying so bulbs mature cleanly and store well after harvest."
+    },
+    {
+      "id": "fenugreek_care",
+      "keywords": ["fenugreek", "methi", "menthya", "vendhayam", "trigonella foenum graecum"],
+      "content": "Fenugreek (Methi, Trigonella foenum-graecum) thrives in 4 to 5 hours of gentle sunlight and loose, well-draining soil. Keep topsoil lightly moist for even germination, especially in shallow Indian balcony trays during cooler autumn and winter months. Avoid dense crowding and harvest tender leafy stems before flowering begins."
+    },
+    {
+      "id": "coriander_care",
+      "keywords": ["coriander", "dhania", "kothambari", "kothamalli", "coriandrum sativum"],
+      "content": "Coriander (Dhania, Coriandrum sativum) grows best in cool Indian weather with gentle morning sun and light afternoon shade. Use loose, well-draining potting mix and keep soil lightly moist without waterlogging. Split whole seeds gently before sowing and harvest outer stems regularly to delay bolting in warm temperatures."
+    },
+    {
+      "id": "cumin_care",
+      "keywords": ["cumin", "jeera", "jeerige", "cuminum cyminum"],
+      "content": "Cumin (Jeera, Cuminum cyminum) is a cool-season crop needing full direct sunlight and well-draining sandy loam soil. Water lightly after sowing and only sparingly once established because humid air and damp soil quickly invite fungal wilt. It thrives in dry, sunny Indian winter regions with good spacing."
+    },
+    {
+      "id": "mustard_care",
+      "keywords": ["mustard", "sarson", "sasive", "brassica nigra"],
+      "content": "Mustard (Sarson, Brassica nigra) prefers full direct sun and fertile, well-draining loamy soil during India's cool rabi season. Water moderately at germination, branching, and pod development while avoiding stagnant water. Thin crowded seedlings early for sturdy stalks and healthy yellow flowering sprays."
+    },
+    {
+      "id": "sesame_care",
+      "keywords": ["sesame", "til", "ellu", "sesamum indicum"],
+      "content": "Sesame (Til, Sesamum indicum) needs full direct sun, warm weather, and light, well-draining sandy loam soil. It tolerates short dry spells well once established but is very sensitive to standing monsoon water. Space seedlings lightly for airflow and reduce watering as lower seed capsules mature."
+    },
+    {
+      "id": "red_sandalwood_care",
+      "keywords": ["red sandalwood", "raktachandan", "kempu gandha", "pterocarpus santalinus"],
+      "content": "Red Sandalwood (Pterocarpus santalinus) prefers full direct sunlight and well-draining rocky, red, or gravelly soil. Water young saplings regularly during hot summers; mature trees handle dry Indian climates reliably. Avoid waterlogged heavy clay and give this slow-growing native hardwood generous open space to mature."
+    },
+    {
+      "id": "sandalwood_care",
+      "keywords": ["sandalwood", "chandan", "srigandha", "sandanam", "santalum album"],
+      "content": "Indian Sandalwood (Chandan, Santalum album) needs full direct sun and well-draining red or loamy soil. As a partial root parasite, young saplings thrive best planted near a suitable host plant such as neem, pongamia, or casuarina. Water lightly during dry spells and avoid wet stagnant soil."
+    },
+    {
+      "id": "jamun_care",
+      "keywords": ["jamun", "nerale", "java plum", "syzygium cumini"],
+      "content": "Jamun (Syzygium cumini) thrives in full direct sunlight and deep, fertile, well-draining loamy soil. Water young saplings steadily through dry summers; mature trees tolerate both seasonal drought and short monsoon dampness well. Plant well clear of narrow driveways because fallen purple fruits stain pavement heavily."
+    },
+    {
+      "id": "custard_apple_care",
+      "keywords": ["custard apple", "sitaphal", "seetaphala", "annona squamosa"],
+      "content": "Custard Apple (Sitaphal, Annona squamosa) loves full direct sunlight, warm dry air, and well-draining rocky or sandy loam soil. Water moderately during flowering and fruit set, cutting back sharply during cool winter dormancy when leaves drop. Avoid heavy soggy clay soils that weaken its shallow root system."
+    },
+    {
+      "id": "sapodilla_care",
+      "keywords": ["sapodilla", "chikoo", "sapota", "manilkara zapota"],
+      "content": "Sapodilla (Chikoo, Manilkara zapota) thrives in full direct sun, warm tropical climates, and deep, well-draining sandy or alluvial loam. Water young plants consistently and mature trees deeply during fruit development, ensuring good monsoon drainage. Mulch the root ring lightly and remove low crowded suckers cleanly."
+    },
+    {
+      "id": "parijata_care",
+      "keywords": ["parijata", "parijatha", "parijat", "harsingar", "pavazhamalli", "nyctanthes arbor tristis"],
+      "content": "Parijata (Night Jasmine, Nyctanthes arbor-tristis) flowers generously with 5 to 6 hours of direct sunlight and well-draining loamy soil. Water deeply when the top inch dries out, avoiding stagnant monsoon water. Lightly prune tall lanky branches after winter blooming to maintain a tidy, fragrant home-garden shrub."
+    },
+    {
+      "id": "crossandra_care",
+      "keywords": ["crossandra", "kanakambaram", "aboli", "crossandra infundibuliformis"],
+      "content": "Crossandra (Kanakambaram, Crossandra infundibuliformis) blooms best in bright morning sun with light afternoon shade and rich, well-draining potting mix. Keep soil evenly moist in warm weather without soaking roots. Feed monthly with organic compost and pinch spent flower spikes to encourage nonstop bright orange blooms."
+    },
+    {
+      "id": "arabian_jasmine_care",
+      "keywords": ["arabian jasmine", "mogra", "mallige", "mallipoo", "jasminum sambac"],
+      "content": "Arabian Jasmine (Mogra, Mallige, Jasminum sambac) demands 5 to 6 hours of bright direct sun and fertile, well-draining soil. Water when the top inch feels dry and keep feeding lightly with compost during summer blooming. Prune stems back slightly after each flush to trigger abundant fragrant white buds."
+    },
+    {
+      "id": "shatavari_care",
+      "keywords": ["shatavari", "asparagus racemosus", "halavu makkala tayi"],
+      "content": "Shatavari (Asparagus racemosus) prefers partial shade to gentle sunlight and loose, sandy, well-draining soil. Water moderately when the topsoil dries out, keeping excess monsoon rain draining cleanly to protect its fleshy storage roots. Give climbing prickly shoots a trellis or small shrub for airy support."
+    },
+    {
+      "id": "giloy_care",
+      "keywords": ["giloy", "guduchi", "amrutha balli", "seendhil", "tinospora cordifolia"],
+      "content": "Giloy (Amrutha Balli, Tinospora cordifolia) thrives in full sun to light shade and almost any well-draining soil. Water young cuttings regularly until established; mature vines are resilient and tolerate dry Indian summers well. Provide a sturdy trellis, fence, or host tree like neem for its fast-growing climbing stems."
+    }
+  ]
+}
