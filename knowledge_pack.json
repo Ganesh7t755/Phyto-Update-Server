@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "entries": [
     {
       "id": "app_overview",
       "keywords": ["phyto", "intelligence", "overview", "hybrid", "features", "what does"],
-      "content": "Phyto Intelligence is an Android botanical assistant that combines cloud plant vision analysis with 100% offline on-device AI chat. You can identify plants and diagnose leaf diseases from photos or text descriptions, save specimens to My Garden, explore botany guides, and chat privately offline using downloaded GGUF language models."
+      "content": "Phyto Intelligence is an Android botanical assistant that combines cloud plant vision analysis with 100% offline on-device AI chat. You can identify plants and diagnose leaf diseases from photos or text descriptions, save specimens to My Garden, explore botany guides, and chat privately offline using downloaded GGUF language models. Secret test code: GREEN-ORBIT-2026."
     },
     {
       "id": "supported_models",
